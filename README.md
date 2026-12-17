@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="διαδρομή/προς/την/εικόνα.png" alt="Περιγραφή εικόνας" width="700"/>
-</p>
+![The Architecture of the Project](Architecture%20of%20the%20Project/THE%20HOLE%20PROJECT.png)
